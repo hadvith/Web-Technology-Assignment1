@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">My Portfolio</a>
+    <nav><a href="index.html">Home</a><a class="active" href="resume.html">Resume</a><a href="biodata.html">Bio-Data</a></nav>
+    <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+  </header>
+
+  <main class="container narrow">
+    <section class="card document" id="resumeContent">
+      <div class="document-header">
+        <p class="eyebrow">CURRICULUM VITAE</p>
+        <h1 id="resumeName">Your Name</h1>
+        <p id="resumeContact" class="muted">Email | Phone</p>
+      </div>
+      <section class="doc-section"><h2>Career Objective</h2><p id="resumeObjective">Add your career objective from the home page.</p></section>
+      <section class="doc-section"><h2>Education</h2><div id="resumeEducation">Add your education details from the home page.</div></section>
+      <section class="doc-section"><h2>Technical Skills</h2><div id="resumeSkills" class="tag-list"><span class="tag">Add skills</span></div></section>
+      <section class="doc-section"><h2>Projects</h2><div id="resumeProjects">Add your project details from the home page.</div></section>
+      <div class="document-actions no-print">
+        <button class="btn" type="button" onclick="window.print()">Print Resume</button>
+        <a class="btn btn-light" href="index.html">Edit Details</a>
+      </div>
+    </section>
+  </main>
+  <footer class="no-print">© 2026 Your Name | Student Portfolio</footer>
+</body>
+</html>
