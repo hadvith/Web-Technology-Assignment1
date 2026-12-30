@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bio-Data</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">My Portfolio</a>
+    <nav><a href="index.html">Home</a><a href="resume.html">Resume</a><a class="active" href="biodata.html">Bio-Data</a></nav>
+    <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+  </header>
+
+  <main class="container narrow">
+    <section class="card document">
+      <div class="document-header"><p class="eyebrow">PERSONAL PROFILE</p><h1>BIO-DATA</h1></div>
+      <table class="biodata-table">
+        <tbody>
+          <tr><th>Full Name</th><td id="bioName">Not provided</td></tr>
+          <tr><th>Date of Birth</th><td id="bioDob">Not provided</td></tr>
+          <tr><th>Gender</th><td id="bioGender">Not provided</td></tr>
+          <tr><th>Father's Name</th><td id="bioFather">Not provided</td></tr>
+          <tr><th>Nationality</th><td id="bioNationality">Not provided</td></tr>
+          <tr><th>Languages Known</th><td id="bioLanguages">Not provided</td></tr>
+          <tr><th>Email</th><td id="bioEmail">Not provided</td></tr>
+          <tr><th>Phone</th><td id="bioPhone">Not provided</td></tr>
+          <tr><th>Hobbies</th><td id="bioHobbies">Not provided</td></tr>
+          <tr><th>Education</th><td id="bioEducation">Not provided</td></tr>
+          <tr><th>Permanent Address</th><td id="bioAddress">Not provided</td></tr>
+        </tbody>
+      </table>
+      <p class="declaration"><strong>Declaration:</strong> I hereby declare that the information furnished above is true to the best of my knowledge.</p>
+      <div class="signature-row"><span><strong>Place:</strong> <span id="bioPlace">__________</span></span><span><strong>Signature:</strong> __________________</span></div>
+      <div class="document-actions no-print">
+        <button class="btn" type="button" onclick="window.print()">Print Bio-Data</button>
+        <a class="btn btn-light" href="index.html">Edit Details</a>
+      </div>
+    </section>
+  </main>
+  <footer class="no-print">© 2026 Your Name | Student Portfolio</footer>
+</body>
+</html>
